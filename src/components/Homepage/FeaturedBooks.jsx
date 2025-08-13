@@ -9,7 +9,7 @@ const books = [
         author: "Sarah Johnson",
         description: "A comprehensive guide to understanding our digital world",
         price: "$24.99",
-        image: "/Images/monitor.jpg",
+        image: "/Images/gurus.jpeg",
     },
     {
         id: 2,
@@ -17,7 +17,7 @@ const books = [
         author: "Alex Chen",
         description: "Master the art of modern software development",
         price: "$29.99",
-        image: "https://images.unsplash.com/photo-1581093588401-01065b3818d0",
+        image: "/Images/codes.jpeg",
     },
     {
         id: 3,
@@ -25,14 +25,13 @@ const books = [
         author: "Maria Garcia",
         description: "Unlock your creative potential with proven techniques",
         price: "$19.99",
-        image: "/Images/monitor.jpg",
+        image: "/Images/developer.jpeg",
     },
 ];
 
-
 const FeaturedBooks = () => {
     return (
-        <div className="py-16 px-4 bg-gray-50">
+        <div className="py-16 px-4 bg-purple-100">
             <div className="max-w-7xl mx-auto">
                 <div className='text-lg text-gray-500 mb-15'>
                     <h2 className="text-3xl font-bold text-center mb-5 text-gray-800">
@@ -45,13 +44,14 @@ const FeaturedBooks = () => {
                     {books.map((book) => (
                         <div
                             key={book.id}
-                            className="bg-white rounded-lg overflow-hidden shadow hover:shadow-md transition"
+                            className="bg-white rounded overflow-hidden shadow hover:shadow-md transition"
                         >
                             <img
                                 src={book.image}
                                 alt={book.title}
-                                className="h-[100vh] w-full object-cover"
+                                className="h-[70vh] w-full object-cover hover:scale-105 transition-transform duration-300"
                             />
+
                             <div className="p-5">
                                 <h3 className="font-semibold tracking-tight text-xl">
                                     {book.title}

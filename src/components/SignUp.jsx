@@ -72,6 +72,7 @@ const SignUp = () => {
                                 <input
                                     name="name"
                                     type="text"
+                                    autoComplete='name'
                                     required
                                     value={form.name}
                                     onChange={handleChange}
@@ -88,6 +89,7 @@ const SignUp = () => {
                                 <input
                                     name="email"
                                     type="email"
+                                    autoComplete='email'
                                     required
                                     value={form.email}
                                     onChange={handleChange}

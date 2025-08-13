@@ -6,9 +6,11 @@ import Footer from '@/components/Homepage/Footer'
 const page = () => {
   return (
     <div>
-      <Navbar/>
-      <PublishBook />
-      <Footer/>
+      <Navbar />
+      <div className='bg-gradient-to-br from-blue-200 via-white to-purple-200'>
+        <PublishBook />
+      </div>
+      <Footer />
     </div>
   )
 }

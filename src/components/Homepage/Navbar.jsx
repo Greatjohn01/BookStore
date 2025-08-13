@@ -28,6 +28,7 @@ const Navbar = () => {
 
           {/* Buttons & Icons */}
           <div className="hidden md:flex items-center space-x-4">
+
             {/* Login & Sign Up */}
             <Link href={'/login'}>
               <button className="text-[#0f172a] hover:bg-gray-200 text-sm font-medium px-3 rounded-md whitespace-nowrap gap-2 justify-center items-center h-9 inline-flex">
@@ -39,9 +40,10 @@ const Navbar = () => {
                 Sign Up
               </button>
             </Link>
+
             {/* Icons */}
             <CiHeart className="w-5 h-5 text-gray-700 cursor-pointer" />
-            <GiShoppingCart className="w-5 h-5 text-gray-700 cursor-pointer" />
+            <Link href={'/cartinfo'}><GiShoppingCart className="w-5 h-5 text-gray-700 cursor-pointer" /></Link>
           </div>
 
           {/* Hamburger Menu */}

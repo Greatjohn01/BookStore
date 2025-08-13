@@ -8,11 +8,11 @@ import Footer from '@/components/Homepage/Footer'
 const page = () => {
   return (
     <div>
-      <Navbar/>
+      <Navbar />
       <Hero />
       <FeaturedBooks />
       <Ready />
-      <Footer/>
+      <Footer />
     </div>
   )
 }

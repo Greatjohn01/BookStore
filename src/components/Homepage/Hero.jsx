@@ -3,7 +3,7 @@ import Link from 'next/link'
 
 const Hero = () => {
     return (
-        <section className="text-center py-20 px-4 bg-gradient-to-br from-blue-50 via-white to-purple-50">
+        <section className="text-center py-20 px-4 bg-gradient-to-br from-blue-300 via-white to-purple-300">
 
             <h1 className="text-4xl sm:text-5xl font-extrabold text-gray-900 mb-4 leading-tight">
                 Discover Your Next <br className="hidden sm:block" /> <span className='text-blue-600'> Great Read </span>

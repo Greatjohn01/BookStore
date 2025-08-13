@@ -1,6 +1,7 @@
 'use client'
 import React, { useRef } from 'react'
 import { useState } from 'react'
+import Link from 'next/link';
 
 const PublishBook = () => {
     const fileInputRef = useRef(null);
@@ -60,8 +61,9 @@ const PublishBook = () => {
 
     return (
         <div className="max-w-4xl mx-auto px-4 py-10">
-            <h1 className="text-2xl md:text-3xl font-bold text-gray-900">Publish New Book</h1>
-            <p className="text-gray-500 mb-6">Add a new book to your store inventory</p>
+            {/* text-gray-900 */}
+            <h1 className="text-2xl md:text-3xl font-bold text-[#0f172a]">Publish New Book</h1>
+            <p className="text-blue-600 mb-6">Add a new book to your store inventory</p>
 
             <form
                 onSubmit={handleSubmit}
@@ -168,7 +170,7 @@ const PublishBook = () => {
                             />
                         </div>
 
-                        
+
                         <div>
                             <label className="block text-sm font-medium text-gray-700">Book Cover Image</label>
                             <input
@@ -255,9 +257,11 @@ const PublishBook = () => {
                         <p className="text-sm text-gray-500 mb-4">
                             View and edit existing books
                         </p>
-                        <button className="w-full py-2 border border-gray-300 rounded-md text-sm font-medium text-gray-800 hover:bg-gray-100 transition">
-                            View All Books
-                        </button>
+
+                        <Link href={'/allbooks'}>
+                            <button className="w-full py-2 border border-gray-300 rounded-md text-sm font-medium text-gray-800 hover:bg-gray-100 transition">View All Books</button>
+                        </Link>
+
                     </div>
 
                     {/* Sales Analytics */}

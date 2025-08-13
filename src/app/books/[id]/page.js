@@ -1,7 +1,6 @@
-// src/app/books/[id]/page.js
 import React from 'react';
+import Link from 'next/link';
 
-// Sample books data (you can also import it from a separate file if shared)
 const books = [
   {
     id: 1,
@@ -26,12 +25,39 @@ const books = [
       { label: "Published", value: "2024" },
     ],
     price: "$24.99",
-    image: "/Images/monitor.jpg",
+    image: "/Images/gurus.jpeg",
   },
+
   {
     id: 2,
-    title: "The Model Portfolio",
-    author: "Hezzy John",
+    title: "Modern Programming",
+    author: "Alex Chen",
+    rating: "★★★★☆",
+    reviews: 127,
+    description:
+      "A comprehensive guide to understanding our digital world and how technology is reshaping every aspect of our lives. This book explores the latest trends, challenges, and opportunities in the digital age.",
+    formats: [
+      { name: "Paperback", price: "$24.99" },
+      { name: "Hardcover", price: "$34.99" },
+      { name: "eBook", price: "$12.99" },
+    ],
+    about:
+      "In The Digital Revolution, Sarah Johnson takes readers on an enlightening journey...",
+    details: [
+      { label: "Pages", value: "342" },
+      { label: "Language", value: "English" },
+      { label: "Publisher", value: "Tech Publications" },
+      { label: "ISBN", value: "978-0123456789" },
+      { label: "Published", value: "2024" },
+    ],
+    price: "$24.99",
+    image: "/Images/codes.jpeg",
+  },
+
+  {
+    id: 3,
+    title: "Creative Thinking",
+    author: "Maria Garcia",
     rating: "★★★★☆",
     reviews: 127,
     description:
@@ -51,9 +77,10 @@ const books = [
       { label: "Published", value: "2024" },
     ],
     price: "$24.99",
-    image: "/Images/monitor.jpg",
+    image: "/Images/developer.jpeg",
   },
-  
+
+
   // Add other books here
 ];
 
@@ -66,10 +93,11 @@ export default function Page({ params }) {
 
   return (
     <div className="max-w-7xl mx-auto px-4 py-10">
+
       <div className="mb-4">
-        <a href="/books" className="text-sm text-blue-700 hover:underline">
-          ← Back to Books
-        </a>
+        <Link href={'/allbooks'}>
+          <div className="text-sm text-blue-700 hover:underline">← Back to Books</div>
+        </Link>
       </div>
 
       <div className="flex flex-col lg:flex-row gap-10">
